@@ -1,7 +1,7 @@
+installed ROS melodic by docker on windows
+
 ### tutorial 
 http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment
-
-installed ROS melodic by docker on windows
 ### some docker info 
 https://zhuanlan.zhihu.com/p/23599229
 ### ros on docker 
@@ -9,7 +9,7 @@ https://hub.docker.com/_/ros
 
 
 ## Docker command
-[in cmd]
+[in cmd]  
 查看镜像  
 `docker images`
 
