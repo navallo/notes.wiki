@@ -10,27 +10,27 @@ https://hub.docker.com/_/ros
 ## Start Ros
 [in cmd]
 查看镜像
-docker images
+`docker images`
 
 删除镜像
-docker rmi image_name/image_id
+`docker rmi image_name/image_id`
 
 启动容器
-docker run -it image_name/image_id /bin/bash
+`docker run -it image_name/image_id /bin/bash`
 
 查看所有容器
-docker ps -a
+`docker ps -a`
 
 查看运行中容器
-docker ps
+`docker ps`
 
 删除容器
-docker rm container_name/container_id
+`docker rm container_name/container_id`
 
 启动、停止、重启容器
-docker start container_name/container_id
-docker stop container_name/container_id
-docker restart container_name/container_id
+`docker start container_name/container_id`
+`docker stop container_name/container_id`
+`docker restart container_name/container_id`
 
 进入容器
-docker attach container_name/container_id
+`docker attach container_name/container_id`
