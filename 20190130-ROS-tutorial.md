@@ -36,7 +36,8 @@ https://hub.docker.com/_/ros
 `docker attach container_name/container_id`
 
 ### ROS
-```C:\Users\zengz>docker ps -a
+```bash
+C:\Users\zengz>docker ps -a
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
 
 C:\Users\zengz>docker images
@@ -88,4 +89,5 @@ root@b3128c2c46ea:/# source ~/melodic_workspace/setup.bash
 root@b3128c2c46ea:/# echo $ROS_PACKAGE_PATH
 /root/melodic_workspace/sandbox:/opt/ros/melodic/share
 
-root@b3128c2c46ea:/#```
+root@b3128c2c46ea:/#
+```
