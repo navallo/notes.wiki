@@ -7,12 +7,13 @@ https://zhuanlan.zhihu.com/p/23599229
 ### ros on docker 
 https://hub.docker.com/_/ros
 
-## Start Ros
+
+## Docker command
 [in cmd]
-查看镜像
+查看镜像\\
 `docker images`
 
-删除镜像
+删除镜像\\
 `docker rmi image_name/image_id`
 
 启动容器
@@ -35,7 +36,7 @@ https://hub.docker.com/_/ros
 进入容器
 `docker attach container_name/container_id`
 
-### ROS
+## ROS
 ```bash
 C:\Users\zengz>docker ps -a
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
