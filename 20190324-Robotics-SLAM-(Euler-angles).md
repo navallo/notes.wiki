@@ -5,6 +5,7 @@ https://en.wikipedia.org/wiki/Euler_angles
 https://www.zhihu.com/question/47736315/answer/236284413
 
 ### To understand templates  
+https://www.cnblogs.com/gw811/archive/2012/10/25/2738929.html
 https://www.geeksforgeeks.org/templates-cpp/
 
 ### To understand Ceres   
