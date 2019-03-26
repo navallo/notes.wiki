@@ -12,4 +12,6 @@ https://www.geeksforgeeks.org/templates-cpp/
 https://blog.csdn.net/cqrtxwd/article/details/78956227  
 http://zhaoxuhui.top/blog/2018/04/04/ceres&ls.html  
 **About bundle-adjustment**   
-http://ceres-solver.org/nnls_tutorial.html#bundle-adjustment
+http://ceres-solver.org/nnls_tutorial.html#bundle-adjustment  
+code  
+https://ceres-solver.googlesource.com/ceres-solver/+/master/examples/simple_bundle_adjuster.cc
