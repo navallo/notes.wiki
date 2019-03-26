@@ -10,3 +10,4 @@ https://www.geeksforgeeks.org/templates-cpp/
 
 ### To understand Ceres   
 https://blog.csdn.net/cqrtxwd/article/details/78956227
+http://zhaoxuhui.top/blog/2018/04/04/ceres&ls.html
