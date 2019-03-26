@@ -5,9 +5,11 @@ https://en.wikipedia.org/wiki/Euler_angles
 https://www.zhihu.com/question/47736315/answer/236284413
 
 ### To understand templates  
-https://www.cnblogs.com/gw811/archive/2012/10/25/2738929.html
+https://www.cnblogs.com/gw811/archive/2012/10/25/2738929.html  
 https://www.geeksforgeeks.org/templates-cpp/
 
 ### To understand Ceres   
-https://blog.csdn.net/cqrtxwd/article/details/78956227
-http://zhaoxuhui.top/blog/2018/04/04/ceres&ls.html
+https://blog.csdn.net/cqrtxwd/article/details/78956227  
+http://zhaoxuhui.top/blog/2018/04/04/ceres&ls.html  
+**About bundle-adjustment**   
+http://ceres-solver.org/nnls_tutorial.html#bundle-adjustment
