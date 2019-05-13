@@ -1,5 +1,5 @@
 # Install Ubuntu on Raspberry Pi and run OpenCV face detection
-### what we need
+### what we need before start
 1. Raspberry Pi 3 b+
 2. pi camera v2
 3. SD (tf) card and its adapter
@@ -12,16 +12,14 @@ I used etcher: https://www.balena.io/etcher/
 Using ubuntu mate: https://ubuntu-mate.org/raspberry-pi/  
 followed https://zhuanlan.zhihu.com/p/64681595?edition=yidianzixun&utm_source=yidianzixun  
 
-### (optional) change some config 
+### (optional) open function or change settings with raspi-config
+* Resolution
+* Camera
+* I2C
 ```
 (In terminal ctrl alt + T)
 raspi-config
 ```
-Raspi-config:
-* Resolution
-* Camera
-* I2C
-
 ### Install VNC server
 ```
 sudo apt install openssh-server
@@ -44,9 +42,18 @@ sudo apt-get install libraspberrypi-dev
 sudo apt install python3-pip
 pip3 install picamera
 sudo apt-get install python3-opencv
-(optional):
+```
+**optional packages**
+```
 sudo apt-get install bluefish
-(or install vim)
+sudo apt install vim
+sudo apt install git
 ```
 
 
+## KNOWN ISSUES
+* under voltage detected
+Tried sudo apt-get update && sudo apt-get dist-upgrade -y 
+on: https://www.element14.com/community/thread/64029/l/under-voltage-detection-raspberry-pi-3-b?displayFullThread=true
+Doesn't work
+* cannot turn on onboard (on screen keyborad)
