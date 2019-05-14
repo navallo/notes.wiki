@@ -28,12 +28,15 @@ sudo apt install sshguard
 chose realVNC: https://www.realvnc.com/en/connect/download/vnc/raspberrypi/
 ```
 use dpkg to install: dpkg -i blah.deb
-(make you VNC self-starting)
+(make you VNC start at boot)
 systemctl enable vncserver-x11-serviced.service
+(other commands)
+systemctl (enable|disable|start|stop) vncserver-x11-serviced.service
+
 ```
 **trouble shooting**
 * If you turn off the VNC server, and it doesn’t self-starting again, run `systemctl enable vncserver-x11-serviced.service` again
-* when direct connect with ethernet, ip address provided by VNC server seems not correct. Use windows cmd `arp -a` get ip for pi, (plug in pi ethernet cable, and one more ip address will show up)
+* when direct connect with ethernet, ip address provided by VNC server seems not correct. Use windows cmd `arp -a` get ip for pi, (plug in pi ethernet cable, and one more ip address will show up), on raspberry pi try `ifconfig` get ethen0 ipv4 address, which should be identical to what shown on VNC server GUI.
 
 ### Install packages for face detection
 ```
