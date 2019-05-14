@@ -34,7 +34,7 @@ systemctl enable vncserver-x11-serviced.service
 ```
 **trouble shooting**
 * For ethernet cable direct connect, the following conditions should be satisfied:  
-    - the address in VNC viewer should be **ubuntu ip address provide by `ifconfig` (ipv4: eth0 inet)**, for example 169.254.118.32, the physical address should be like ether b8:27:eb:09:e0:d5
+    - the address in VNC viewer should be **ubuntu ip address provide by `ifconfig` (ipv4: eth0 inet)**, for example 169.254.118.32, the physical address should be like ether b8:27:eb:09:e0:d5. (unfortunately, thie address can change, such as change WLAN shared or not on windows)
     - this id address should also be shown on VNC server GUI
     - In windows cmd, `apr -a` will show some ipv4 address, one of them should be 169.254.118.32 for example, and physical address b8:27:eb:09:e0:d5
     - tests passed under two conditions, ubuntu mate as server and windows as the viewer, both signed in.
