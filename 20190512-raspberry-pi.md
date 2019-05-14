@@ -1,5 +1,5 @@
 # Install Ubuntu on Raspberry Pi and run OpenCV face detection
-### what we need before start
+### Things we need before start
 1. Raspberry Pi 3 b+
 2. pi camera v2
 3. SD (tf) card and its adapter
