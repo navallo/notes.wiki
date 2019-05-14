@@ -22,6 +22,7 @@ raspi-config
 ```
 ### Install VNC server
 ```
+(optional)
 sudo apt install openssh-server
 sudo apt install sshguard
 ```
@@ -30,13 +31,22 @@ chose realVNC: https://www.realvnc.com/en/connect/download/vnc/raspberrypi/
 use dpkg to install: dpkg -i blah.deb
 (make you VNC start at boot)
 systemctl enable vncserver-x11-serviced.service
-(other commands)
-systemctl (enable|disable|start|stop) vncserver-x11-serviced.service
-
 ```
 **trouble shooting**
-* If you turn off the VNC server, and it doesn’t self-starting again, run `systemctl enable vncserver-x11-serviced.service` again
-* when direct connect with ethernet, ip address provided by VNC server seems not correct. Use windows cmd `arp -a` get ip for pi, (plug in pi ethernet cable, and one more ip address will show up), on raspberry pi try `ifconfig` get ethen0 ipv4 address, which should be identical to what shown on VNC server GUI.
+* For ethernet cable direct connect, the following conditions should be satisfied:  
+    - the address in VNC viewer should be **ubuntu ip address provide by `ifconfig` (ipv4: eth0 inet)**, for example 169.254.118.32, the physical address should be like ether b8:27:eb:09:e0:d5
+    - this id address should also be shown on VNC server GUI
+    - In windows cmd, `apr -a` will show some ipv4 address, one of them should be 169.254.118.32 for example, and physical address b8:27:eb:09:e0:d5
+    - tests passed under two conditions, ubuntu mate as server and windows as the viewer, both signed in.
+    - without WLAN sharing: windows turn off WLAN sharing, ubuntu set ethernet connnetion ipv4 to be **Link local only**, three ip addresses are identical 
+    - with WLAN sharing: windows turn on WLAN sharing, ubuntu set ethernet connnetion ipv4 to be **Automatic DHCP**, three ip addresses are identical, and in windows `apr -a`, there are two ip addresses with a same physical address, the second one will be b8:27:eb:09:e0:d5 for example. (This method seems failed under Xfinity wifi)
+    - things to try: disconnect wired connection; restart VNC by `systemctl (stop|start) vncserver-x11-serviced.service`
+
+* If you turn off the VNC server, and it doesn’t self-starting again, just run `systemctl enable vncserver-x11-serviced.service` again
+```
+(other commands)
+systemctl (enable|disable|start|stop) vncserver-x11-serviced.service
+```
 
 ### Install packages for face detection
 ```
