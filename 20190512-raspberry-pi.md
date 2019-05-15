@@ -38,7 +38,7 @@ systemctl enable vncserver-x11-serviced.service
     - this id address should also be shown on VNC server GUI
     - In windows cmd, `apr -a` will show some ipv4 address, one of them should be 169.254.118.32 for example, and physical address b8:27:eb:09:e0:d5
 * tests passed under several conditions, ubuntu mate as server and windows as the viewer, both signed in.
-    - when everything goes wrong, try to back to this setting: windows turn off WLAN sharing, ubuntu set ethernet connnetion ipv4 to be **Manual**, ip addresses be 169.254.19.19, netmusk 16, ipv6 be Link local only; on windows side, set ipv4 be automatic, or set ipv4 ip 192.168.137.1, musk 255.255.255.0
+    - when everything goes wrong, try to back to this setting: windows turn off WLAN sharing, ubuntu set ethernet connnetion ipv4 to be **Manual**, ip addresses be 169.254.19.19, netmusk 16, ipv6 be Link local only; on windows side, set ipv4 be automatic, then restart everything.
     - without WLAN sharing: windows turn off WLAN sharing, ubuntu set ethernet connnetion ipv4 to be **Link local only**, three ip addresses are identical 
     - with WLAN sharing: windows turn on WLAN sharing, ubuntu set ethernet connnetion ipv4 to be **Automatic DHCP**, three ip addresses are identical, and in windows `apr -a`, there are two ip addresses with a same physical address, the second one will be b8:27:eb:09:e0:d5 for example. (This method seems failed under Xfinity wifi)
     - things to try: disconnect wired connection; restart VNC by `systemctl (stop|start) vncserver-x11-serviced.service`
