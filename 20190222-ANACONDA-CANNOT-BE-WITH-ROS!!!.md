@@ -11,3 +11,7 @@ sudo apt-get remove ros-*
 sudo apt-get autoremove
 Then, you should check your ~/.bashrc (as noted before). Check for your /opt/ directory, where a ROS folder may still exist.
 ```
+
+***
+add on 20190523
+apt install nodejs-dev node-gyp libssl1.0-dev, this uninstall lot of ROS-related stuff
