@@ -8,7 +8,7 @@ sudo apt update
 
 sudo apt install ros-melodic-desktop-full
 ```
-if you encounter
+* if you encounter
 
 ```
 E: Unable to locate package ros-melodic-desktop-full
@@ -16,15 +16,17 @@ E: Unable to locate package ros-melodic-desktop-full
 
 NEED TO change **juno** (which is elementary os) to **bionic** in /etc/apt/sources.list.d/ros-latest.list
 https://answers.ros.org/question/272787/ros-on-ubuntu-loki-elementary-os-problem-installing/
+
+* add ros override for elementary os
 ```
 export ROS_OS_OVERRIDE=ubuntu:18.04:bionic
 ```
 
-And follow all the steps including
+* And follow all the steps including
 ```
 sudo apt install python-rosinstall python-rosinstall-generator python-wstool build-essential
 ```
-check install
+* check install
 ```
 roscore
 ```
