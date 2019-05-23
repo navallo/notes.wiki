@@ -17,7 +17,8 @@ E: Unable to locate package ros-melodic-desktop-full
 NEED TO change **juno** (which is elementary os) to **bionic** in /etc/apt/sources.list.d/ros-latest.list
 https://answers.ros.org/question/272787/ros-on-ubuntu-loki-elementary-os-problem-installing/
 
-* add ros override for elementary os
+* ros override for elementary os
+add the following code in **~/.bashrc**
 ```
 export ROS_OS_OVERRIDE=ubuntu:18.04:bionic
 ```
