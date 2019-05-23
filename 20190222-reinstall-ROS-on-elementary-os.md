@@ -8,7 +8,7 @@ sudo apt update
 
 sudo apt install ros-melodic-desktop-full
 ```
-if you encount
+if you encounter
 
 ```
 E: Unable to locate package ros-melodic-desktop-full
