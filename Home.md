@@ -7,3 +7,6 @@
 ### 201905 - tiny swarm robot
 * [20190512 raspberry pi](https://github.com/navallo/notes/wiki/20190512-raspberry-pi)
 * [20190514 Arduino](https://github.com/navallo/notes/wiki/20190514-Arduino)
+
+### others  
+* [20190604 reinstall ubuntu16 on Z7](https://github.com/navallo/notes/wiki/20190604-reinstall-ubuntu16-on-Z7)
