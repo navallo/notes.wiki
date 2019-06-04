@@ -1,6 +1,8 @@
 ## NOTES
   
 ### 201905 - robot summer
+
+* [20190604 Jackal Simulation](https://github.com/navallo/notes/wiki/20190604-Jackal-Simulation)
 * [20190530 Jackal commands](https://github.com/navallo/notes/wiki/20190530-Jackal-commands)
 * [20190530 resources of AMRL](https://github.com/navallo/notes/wiki/20190530-resources-of-AMRL)
 
