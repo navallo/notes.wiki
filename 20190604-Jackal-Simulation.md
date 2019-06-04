@@ -194,4 +194,6 @@ https://gist.github.com/vfdev-5/57a0171d8f5697831dc8d374839bca12
 https://github.com/jackal/  
 https://robots.ros.org/jackal/   
 * make moving humans  
+(world files are in /usr/share/gazebo-7/worlds)
 http://gazebosim.org/tutorials?tut=actor&cat=build_robot  
+
