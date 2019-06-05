@@ -17,7 +17,7 @@ drwxrwxrwx 1 navallo navallo  512 Feb 11 09:38 ..
 
 ```
 ### Need a key
-referring to 
+referring to  
 https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/#platform-windows
 
 ```
@@ -67,6 +67,11 @@ navallo@KAMIBOAT:~/code$ xclip -sel clip < ~/.ssh/id_rsa.pub
 
 
 ```
+After you generate a key, you need to add it to GitHub account.  
+referring to  
+https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/#platform-windows
+
+
 ### try again
 ```
 navallo@KAMIBOAT:~/code$ git clone --recurse-submodules git@github.com:umass-amrl/CS603_Particle_Filter.git
