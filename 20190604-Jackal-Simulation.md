@@ -179,7 +179,11 @@ terminate called recursively
 Aborted (core dumped)
 [gazebo-2] process has died [pid 12018, exit code 134 ...
 ```
-
+6. Control the robot
+```
+sudo apt-get install ros-kinetic-teleop-twist-keyboard
+rosrun teleop_twist_keyboard teleop_twist_keyboard.py
+```
 
 ### Useful links
 * The full repo of jackal and velodyne:  
