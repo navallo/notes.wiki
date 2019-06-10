@@ -15,5 +15,10 @@ rosrun tf static_trsform_publisher 0 0 0 0 0 0 1 map base_scan 10
 
 [terminal 3]
 rosrun rviz rviz
+
+(optional to control)
+[terminal 4]
+sudo apt-get install ros-kinetic-teleop-twist-keyboard
+rosrun teleop_twist_keyboard teleop_twist_keyboard.py
 ```
 
