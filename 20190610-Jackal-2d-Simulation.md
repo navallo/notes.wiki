@@ -11,7 +11,7 @@ cd ~/code/menge_ros_ws/ && source devel/setup.bash && cd src/menge_ros/
 rosrun menge_sim menge_sim -p examples/core/periodic2.xml
 
 [terminal 2]
-rosrun tf static_trsform_publisher 0 0 0 0 0 0 1 map base_scan 10
+rosrun tf static_transform_publisher 0 0 0 0 0 0 1 map base_scan 10
 
 [terminal 3]
 rosrun rviz rviz
