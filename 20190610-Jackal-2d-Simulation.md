@@ -36,6 +36,10 @@ rosrun rviz rviz
 sudo apt-get install ros-kinetic-teleop-twist-keyboard
 rosrun teleop_twist_keyboard teleop_twist_keyboard.py
 ```
+(optional) To **visualize** change of position as a graph
+[terminal 5]
+rosrun rqt_plot rqt_plot 
+(enter)/pose/pose/position/x
 
 **decrypted**
 ```
