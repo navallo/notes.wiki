@@ -40,6 +40,7 @@ rosrun teleop_twist_keyboard teleop_twist_keyboard.py
 [terminal 5]
 rosrun rqt_plot rqt_plot 
 (enter)/pose/pose/position/x
+(to measure the hz) rostopic hz /cmd_vel -w 10
 
 **decrypted**
 ```
